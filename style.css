@@ -1,0 +1,88 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #1a1a2e, #16213e);
+    color: #eee;
+    line-height: 1.6;
+}
+
+header {
+    background: #0f3460;
+    color: white;
+    text-align: center;
+    padding: 2rem 1rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.8rem;
+}
+
+main {
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.games h2 {
+    text-align: center;
+    color: #4ecca3;
+    margin-bottom: 2rem;
+    font-size: 2.2rem;
+}
+
+.game-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1.8rem;
+}
+
+.game-card {
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 15px;
+    padding: 1.5rem;
+    text-align: center;
+    border: 1px solid #4ecca3;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(5px);
+}
+
+.game-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(78, 204, 163, 0.4);
+    background: rgba(255, 255, 255, 0.12);
+}
+
+.game-card h3 {
+    color: #4ecca3;
+    margin-top: 0;
+}
+
+.play-btn {
+    display: inline-block;
+    background: linear-gradient(to right, #4ecca3, #2a9d8f);
+    color: white;
+    padding: 0.8rem 1.8rem;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 1rem;
+    transition: all 0.3s;
+    border: none;
+    cursor: pointer;
+}
+
+.play-btn:hover {
+    background: linear-gradient(to right, #2a9d8f, #21867a);
+    box-shadow: 0 0 15px #4ecca3;
+}
+
+footer {
+    text-align: center;
+    padding: 1.5rem;
+    background: #0a1931;
+    color: #aaa;
+    margin-top: 3rem;
+}
